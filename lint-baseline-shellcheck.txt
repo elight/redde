@@ -1,0 +1,13 @@
+debconf: delaying package configuration, since apt-utils is not installed
+./design/screenshots/mac-capture.sh:1:1: error: ShellCheck only supports sh/bash/dash/ksh scripts. Sorry! [SC1071]
+./design/screenshots/capture.sh:1:1: error: ShellCheck only supports sh/bash/dash/ksh scripts. Sorry! [SC1071]
+./design/video/day_status.sh:1:1: error: ShellCheck only supports sh/bash/dash/ksh scripts. Sorry! [SC1071]
+./design/video/take23.sh:1:1: error: ShellCheck only supports sh/bash/dash/ksh scripts. Sorry! [SC1071]
+./design/video/record.sh:1:1: error: ShellCheck only supports sh/bash/dash/ksh scripts. Sorry! [SC1071]
+./companion/calendar-mcp/install.sh:1:1: error: ShellCheck only supports sh/bash/dash/ksh scripts. Sorry! [SC1071]
+./scripts/hermes-lab/lab.sh:1:1: error: ShellCheck only supports sh/bash/dash/ksh scripts. Sorry! [SC1071]
+./scripts/carplay-preview.sh:1:1: error: ShellCheck only supports sh/bash/dash/ksh scripts. Sorry! [SC1071]
+./scripts/terminal-lab/lab.sh:1:1: error: ShellCheck only supports sh/bash/dash/ksh scripts. Sorry! [SC1071]
+./scripts/carplay-simulator.sh:1:1: error: ShellCheck only supports sh/bash/dash/ksh scripts. Sorry! [SC1071]
+./scripts/smoothness.sh:13:1: warning: Use 'cd ... || exit' or 'cd ... || return' in case cd fails. [SC2164]
+./scripts/smoothness.sh:39:18: note: Double quote to prevent globbing and word splitting. [SC2086]
